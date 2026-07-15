@@ -1,5 +1,3 @@
-Alright Cindy 🌸 — let’s strip this **Lesson 4: Minimum Authentication with FastAPI** down to the essentials so you can see the big picture without drowning in detail.  
-
 
 ![Lesson 4 diagram Authentication](Images/LE_1.4.png)
 
