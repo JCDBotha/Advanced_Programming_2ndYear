@@ -1,4 +1,4 @@
-![Lesson 3 diagram](C:/NGPRO262/Images/LE_1.3.png)
+![Lesson 3 diagram](C:/NGPRO262/Advanced_Programming_2ndYear/Images/LE_1.3.png)
 
 # Lesson 3 – FastAPI with SQLite
 
